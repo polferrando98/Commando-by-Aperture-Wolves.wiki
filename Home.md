@@ -9,7 +9,7 @@ Commando is a classic game of the shoot’em up genre. In this game you will hav
 ---
 Aperture Wolves:
 
-*Management: [Pol Ferrando](https://github.com/polferrando98).
-*Art/Design: [Roger Sánchez](https://github.com/RogerJimbo).
-*Code: [Marc Garcia](https://github.com/MaxitoSama).
-*QA: [Clara Ratera](https://github.com/RustikTie).
+* Management: [Pol Ferrando](https://github.com/polferrando98).
+* Art/Design: [Roger Sánchez](https://github.com/RogerJimbo).
+* Code: [Marc Garcia](https://github.com/MaxitoSama).
+* QA: [Clara Ratera](https://github.com/RustikTie).
