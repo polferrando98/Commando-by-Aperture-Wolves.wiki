@@ -12,16 +12,16 @@ Aperture Wolves:
 * Management:
 
  <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Pol.jpg" width="90">
- [Pol Ferrando](https://github.com/polferrando98).
+    [Pol Ferrando](https://github.com/polferrando98).
 * Art/Design: 
 
  <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Jimbo.jpg" width="90">
- [Roger Sánchez](https://github.com/RogerJimbo).
+    [Roger Sánchez](https://github.com/RogerJimbo).
 * Code:
 
  <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Max.jpg" width="90">
- [Marc Garcia](https://github.com/MaxitoSama).
+    [Marc Garcia](https://github.com/MaxitoSama).
 * QA: 
 
  <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Clara.jpg" width="90">
- [Clara Ratera](https://github.com/RustikTie).
+    [Clara R. Gracià](https://github.com/RustikTie).
