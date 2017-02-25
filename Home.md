@@ -29,3 +29,12 @@ Aperture Wolves:
 
  <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Clara.jpg" width="90">
     [Clara R. Gracià](https://github.com/RustikTie).
+
+---
+Index:
+
+1-General Analysis.
+2-Design.
+3-UI.
+4-Audio.
+5-Art.
