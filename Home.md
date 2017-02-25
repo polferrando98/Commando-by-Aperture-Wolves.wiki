@@ -1,6 +1,6 @@
 <p align="center">
-  <img /[[https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/CommandoLogo.png|<alt=CommandoLogo.png>]]
->
+  <img />
+[[https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/CommandoLogo.png|<alt=CommandoLogo.png>]]
 </p>
 
 
