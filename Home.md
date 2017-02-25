@@ -1,6 +1,6 @@
 <p align="center">
   <img />
-[[https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/CommandoLogo.png|<alt=CommandoLogo.png>]]
+[[https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/CommandoLogo.png]]
 </p>
 
 ---
@@ -8,23 +8,23 @@ Commando is a classic game of the shoot’em up genre. In this game you will hav
 
 <p align="center">
   <img />
-[[https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Gameplay.jpg]]
+[[https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/Gameplay.jpg]]
 </p>
 ---
 Aperture Wolves:
 
 * Management: [Pol Ferrando](https://github.com/polferrando98).
 
- <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Pol.jpg" width="90">
+ <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/Pol.jpg" width="90">
 * Art/Design: [Roger Sánchez](https://github.com/RogerJimbo).
 
- <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Jimbo.jpg" width="90">
+ <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/Jimbo.jpg" width="90">
 * Code: [Marc Garcia](https://github.com/MaxitoSama).
 
- <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Max.jpg" width="90">
+ <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/Max.jpg" width="90">
 * QA: [Clara R. Gracià](https://github.com/RustikTie).
 
- <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Clara.jpg" width="90">
+ <img src="https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/Clara.jpg" width="90">
 
 ---
 Index:
