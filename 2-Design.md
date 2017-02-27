@@ -1,6 +1,6 @@
 Design
 
-****Analysis of each level
+**Analysis of each level**
  
 Super Joe, the main character arrives in a helicopter to the first area. He says good-bye to the vehicle, and moves back to the center of the screen. Is there where you take control of the game. 
 
