@@ -17,7 +17,7 @@ The black screen appears with a blue soldier eating.
 
 The final area, starts with some long holes in the ground that cross the field. To cross them there are metal bridges. There are three holes, after those appear palm trees again and a little wall with two soldiers behind. In this part appear soldiers with bazooka weapons. Just after the stone wall, there is a road with a grey and orange military plane. The road goes from the right bottom part to the left top part of the screen. On the right side, there is a rounded roof bunker and after that another road. The two motorbikes come from the left. After that there is a kind of control tower with a soldier on top that shoots you. Then there is another rounded roof bunker on the left. From the door of that bunker it comes a green character. Then there are a few soldiers with bazooka and two motorbikes coming from the left. After that you arrive to a kind of big bunker or castle protected by soldiers on the windows. Another green character comes from the door followed by many soldiers. When entering the castle, the windows turn into fire. And the helicopter comes to pick you up and flies over the battlefield.  A message appears on the screen: “CONGRATULATION YOUR FIRST DUTY FINISHED”. Then it leaves you on the first area of your second duty.
 
-Gameplay
+**Gameplay**
 
 The player moves the character in 8 possible directions: up, down, left, right and their diagonals (NE, SE, SW, NW). Also he can shoot bullets with his weapon in all the directions above and throw grenades but only to the north direction. Over the map, the player will find boxes containing grenades. If Super Joe gets shot or touched by a soldier, he will lose a live, when he runs out of lives the game will end. One bullet will be enough to kill any enemy but the ones on vehicles, those can’t be killed.
 
@@ -31,7 +31,7 @@ Soldiers carrying prisoners give 1000 points.
 The character receives another live when he scores 10000 points, 60000 points, 110000 points. The maximum of lives that a character can have is six which is represented with five blue little soldiers on the bottom left part. 
 
 
-Intermissions
+**Intermissions**
 
 In between every level or area, appear those screens where a soldier is doing different things and tells you the area you have completed and the area you’re about to begin.  
 There are 4 areas, the first area, the second area, the third area and the final area. Once you have completed those areas it is called as the end of your first duty. The helicopter takes you back to the beginning, the points, medals grenades and lives remain the same. 
