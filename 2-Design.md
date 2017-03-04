@@ -24,6 +24,8 @@ The third area begins with some little bunkers (16) surrounded by rocks with doo
 The black screen appears with a blue soldier eating. 
 “BROKE THE 2ND AREA NOW RUSH TO THE LAST AREA”
 
+![](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/Area%203.jpg)
+
 **The final area**
 
 The final area, starts with some long holes in the ground that cross the field. To cross them there are metal bridges. There are three holes, after those appear palm trees again and a little wall with two soldiers behind. In this part appear soldiers with bazooka weapons. Just after the stone wall, there is a road with a grey and orange military plane. The road goes from the right bottom part to the left top part of the screen. On the right side, there is a rounded roof bunker and after that another road. The two motorbikes come from the left. After that there is a kind of control tower with a soldier on top that shoots you. Then there is another rounded roof bunker on the left. From the door of that bunker it comes a green character. Then there are a few soldiers with bazooka and two motorbikes coming from the left. After that you arrive to a kind of big bunker or castle protected by soldiers on the windows. Another green character comes from the door followed by many soldiers. When entering the castle, the windows turn into fire. And the helicopter comes to pick you up and flies over the battlefield.  A message appears on the screen: “CONGRATULATION YOUR FIRST DUTY FINISHED”. Then it leaves you on the first area of your second duty.
