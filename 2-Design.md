@@ -17,6 +17,7 @@ The second area has a more desertic look. After a few steps, a green motorbike c
 The black screen appears with a blue soldier drinking from a bottle. 
 “BROKE THE 2ND AREA NOW RUSH TO THE 3RD AREA”
 
+![](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/Area%202.jpg)
 **The third area**
 
 The third area begins with some little bunkers (16) surrounded by rocks with doors that open. From inside come soldiers. Next to some of those bunkers there are holes, but there are no soldiers hidden there. The we get to a bridge. Over the bridge there are soldiers and a motorbike all of them throwing grenades. After the bridge, there is a wall of sandstone L shaped. Then there are  two trucks coming from the right and a motorbike coming from the left. From the back of the trucks jump the soldiers. After the second truck, there is a car and two motorbikes coming from the left and two cars coming from the right. After that, there is a truck in the middle of the screen going forward, with a soldier inside that throws grenades. When you get throw all that, you arrive to the area final wall, protected by two brown soldiers one in each side, which are behind a little protection wall and have a cannon. Again it comes the green character from the big door.
