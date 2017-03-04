@@ -47,7 +47,7 @@ The character receives another live when he scores 10000 points, 60000 points, 1
 
 **Intermissions**
 
-In between every level or area, appear those screens where a soldier is doing different things and tells you the area you have completed and the area you’re about to begin.  
+In between every level or area, appear those screens where a soldier is doing different things such as smoking or drinking  and tells you the area you have completed and the area you’re about to begin.  
 There are 4 areas, the first area, the second area, the third area and the final area. Once you have completed those areas it is called as the end of your first duty. The helicopter takes you back to the beginning, the points, medals grenades and lives remain the same. 
 
 
