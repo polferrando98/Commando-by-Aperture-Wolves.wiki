@@ -6,9 +6,9 @@ We can divide the art in two main parts: The background and the characters or in
 ##Super Joe##
  
 Super Joe is the main character of the game, he is a soldier capable of fighting against a hole army on his own and winning.
-He dresses in blue with a blue hemet and black boots. He is rolled up and olds a grey and black weapon. He also has a yellow belt over his chest and two red little bags in his waist. He is a hefty guy but in good shape and blond as it is shown in the intermissions. 
+He dresses in blue with a blue hemet and black boots. He is rolled up and olds a grey and black weapon. He also has a yellow belt over his chest that is placed on his right shoulder. and two red little bags in his waist. He is a hefty guy but in good shape and blond as it is shown in the intermissions. 
 
 ![](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/CommandoArt.png)
 
-Super Joe is right handed as we can see how he holds his weapon. He can move in 8 possible directions and also shoot in all of those. The yellow belt he wears, is placed on his right shoulder. 
+Super Joe is right handed as we can see how he holds his weapon. He can move in 8 possible directions and also shoot in all of those.  
 ![](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/Super%20Joe.jpg)
