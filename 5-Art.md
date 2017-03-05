@@ -10,3 +10,4 @@ He dresses in blue with a blue hemet and black boots. He is rolled up and olds a
 
 ![](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/CommandoArt.png)
 
+![](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/Super%20Joe.jpg)
