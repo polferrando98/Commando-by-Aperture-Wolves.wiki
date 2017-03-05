@@ -10,4 +10,5 @@ He dresses in blue with a blue hemet and black boots. He is rolled up and olds a
 
 ![](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/CommandoArt.png)
 
+Super Joe is right handed as we can see how he holds his weapon. He can move in 8 possible directions and also shoot in all of those. The yellow belt he wears, is placed on his right shoulder. 
 ![](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/fotos%20wiki/Super%20Joe.jpg)
