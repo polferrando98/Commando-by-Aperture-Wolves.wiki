@@ -5,4 +5,6 @@ We can divide the art in two main parts: The background and the characters or in
 
 ##Super Joe##
  
+Super Joe is the main character of the game, he is a soldier capable of fighting against a hole army on his own and winning.
+He dresses in blue with a blue hemet and black boots. He is rolled up and olds a grey and black weapon. He also has a yellow belt over his chest and two red little bags in his waist. He is a hefty guy but in good shape and blond as it is shown in the intermissions. 
 
