@@ -16,8 +16,16 @@ This image is more visually apealling and despite the fact that it does not incl
 
 After a few seconds, the game switches to this picture displaying the high scores of the seven best players. We can also see that the copyright information of capcom is displayed constanly.
 
+## End game screen ## 
+
+The end screen is not a screen as such, we can only see the words game over where the player died.
+
+![End screen screenshot](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/end%20screen.png?raw=true)
+
 ## In game ##
 
-Inside the game, 
+Inside the game, at the top of the screen we can see the score of the player and a top score, probably to provoke the player into beating it.
 
 ![In game screenshot](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Gameplay%20screenshot.png?raw=true)
+
+At the bottom of the screen we have icons of the player representing the remaining lives and right next we can see an icon of a granade and the ammount of them.
