@@ -2,7 +2,7 @@ The user interface in Commando follows the arcade style. While nowadays UI's try
 
 ##  Attracting the player: 
 
-![Insert coin](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Insert%20coin.png)
+![Insert coin](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Fotos%20Wiki/Insert%20coin.png)
 
 This is the first image that we see in Commandos. It is not specially attractive, but it is clear with the instructions, and the game automatically quickly switches to another screen: 
 
