@@ -16,7 +16,7 @@ This image is more visually apealling and despite the fact that it does not incl
 
 After a few seconds, the game switches to this picture displaying the high scores of the seven best players. We can also see that the copyright information of capcom is displayed constanly.
 
-## End game screen ## 
+## End game screen## 
 
 The end screen is not a screen as such, we can only see the words game over where the player died.
 
