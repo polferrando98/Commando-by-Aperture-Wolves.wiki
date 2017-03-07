@@ -20,7 +20,7 @@ After a few seconds, the game switches to this picture displaying the high score
 
 The end screen is not a screen as such, we can only see the words game over where the player died.
 
-![End screen screenshot](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/end%20screen.png?raw=true)
+![End screen screenshot](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/blob/master/Fotos%20Wiki/end%20screen.png)
 
 ## In game ##
 
