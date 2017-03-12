@@ -29,20 +29,15 @@ Commando is a classic game from the shoot’em up genre. In this game you gain c
 
 ## Index:
 
-1. General Analysis:
-https://github.com/polferrando98/Commando-by-Aperture-Wolves/wiki/1.-General-Analysis
+[1. General Analisis](https://github.com/polferrando98/Commando-by-Aperture-Wolves/wiki/1.-General-Analysis)
 
-2. Design:
-https://github.com/polferrando98/Commando-by-Aperture-Wolves/wiki/2.--Design
+[2. Design](https://github.com/polferrando98/Commando-by-Aperture-Wolves/wiki/2.--Design)
 
-3. UI:
-https://github.com/polferrando98/Commandos-by-Aperture-Wolves/wiki/3.-UI
+[3. User Interface ](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/wiki/3.-UI)
 
-4. Audio:
-https://github.com/polferrando98/Commandos-by-Aperture-Wolves/wiki/4.-Audio
+[4. Audio](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/wiki/4.-Audio)
 
-5. Art:
-https://github.com/polferrando98/Commandos-by-Aperture-Wolves/wiki/5.-Art
+[5. Art](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/wiki/5.-Art)
 
 
 |[Next Page](https://github.com/polferrando98/Commando-by-Aperture-Wolves/wiki/1.-General-Analysis)|
