@@ -16,12 +16,15 @@ Commando is a classic game from the shoot’em up genre. In this game you gain c
 * Management: [Pol Ferrando](https://github.com/polferrando98).
 
  <img src="https://github.com/polferrando98/Commando-by-Aperture-Wolves/blob/master/assets%20wiki/Fotos%20Wiki/Profile%20photos%20and%20cover/Pol.jpg" width="90">
+
 * Art/Design: [Roger Sánchez](https://github.com/RogerJimbo).
 
  <img src="https://github.com/polferrando98/Commando-by-Aperture-Wolves/blob/master/assets%20wiki/Fotos%20Wiki/Profile%20photos%20and%20cover/Jimbo.jpg" width="90">
+
 * Code: [Marc Garcia](https://github.com/MaxitoSama).
 
  <img src="https://github.com/polferrando98/Commando-by-Aperture-Wolves/blob/master/assets%20wiki/Fotos%20Wiki/Profile%20photos%20and%20cover/Max.jpg" width="90">
+
 * QA: [Clara R. Gracià](https://github.com/RustikTie).
 
  <img src="https://github.com/polferrando98/Commando-by-Aperture-Wolves/blob/master/assets%20wiki/Fotos%20Wiki/Profile%20photos%20and%20cover/Clara.jpg" width="90">
